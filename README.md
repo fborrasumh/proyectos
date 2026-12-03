@@ -5,15 +5,20 @@ Portada que presenta los proyectos de IA en los que trabajo. Publicada en **http
 | Proyecto | Web |
 |---|---|
 | Aplicaciones IA (catálogo) | https://fborrasumh.github.io/ia/ |
+| KitIA (8 apps para estudiantes) | https://fborrasumh.github.io/kitia/ |
+| MedicinIA | https://fborrasumh.github.io/medicinia/ |
 | ProfesorIA | https://fborrasumh.github.io/profesoria/ |
 | InvestigadorIA | https://fborrasumh.github.io/investigadoria/ |
 | TransferIA | https://fborrasumh.github.io/transferia/ |
 | Internacionalización Universitaria con IA | https://fborrasumh.github.io/relacionesinternacionalesia/ |
 | Calidad Universitaria con IA | https://fborrasumh.github.io/calidaduniversitaria/ |
 | IA para asociaciones de pacientes (ProPatiens) | https://fborrasumh.github.io/propatiens/ |
-| OráculoMIR | https://fborrasumh.github.io/oraculomir/ |
+| Oráculo (FSE 2027) | https://fborrasumh.github.io/oraculo/ |
 | PAUsible | https://fborrasumh.github.io/pausible/ |
 | EstéticIA | https://fborrasumh.github.io/esteticia/ |
 | Kit EstéticIA | https://fborrasumh.github.io/kitesteticia/ |
+| SostenIA | https://fborrasumh.github.io/sostenia/ |
+| LabIA | https://fborrasumh.github.io/labia/ |
+| DelphIA | https://fborrasumh.github.io/delphia/ |
 
 Autor: Fernando Borrás Rocher · [ORCID 0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)
