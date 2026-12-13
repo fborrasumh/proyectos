@@ -7,9 +7,12 @@ Portada que presenta los proyectos de IA en los que trabajo. Publicada en **http
 | Aplicaciones IA (catálogo) | https://fborrasumh.github.io/ia/ |
 | KitIA (8 apps para estudiantes) | https://fborrasumh.github.io/kitia/ |
 | MedicinIA | https://fborrasumh.github.io/medicinia/ |
+| CampusIA | https://fborrasumh.github.io/campusia/ |
 | ProfesorIA | https://fborrasumh.github.io/profesoria/ |
 | InvestigadorIA | https://fborrasumh.github.io/investigadoria/ |
 | TransferIA | https://fborrasumh.github.io/transferia/ |
+| Estudiante IA 2027 | https://fborrasumh.github.io/estudiante_ia2027/ |
+| PymIA | https://fborrasumh.github.io/pymia/ |
 | Internacionalización Universitaria con IA | https://fborrasumh.github.io/relacionesinternacionalesia/ |
 | Calidad Universitaria con IA | https://fborrasumh.github.io/calidaduniversitaria/ |
 | IA para asociaciones de pacientes (ProPatiens) | https://fborrasumh.github.io/propatiens/ |
