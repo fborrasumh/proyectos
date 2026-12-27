@@ -18,6 +18,9 @@ Portada que presenta los proyectos de IA en los que trabajo. Publicada en **http
 | Internacionalización Universitaria con IA | https://fborrasumh.github.io/relacionesinternacionalesia/ |
 | Calidad Universitaria con IA | https://fborrasumh.github.io/calidaduniversitaria/ |
 | IA para asociaciones de pacientes (ProPatiens) | https://fborrasumh.github.io/propatiens/ |
+| Del prompt al DOI | https://delpromptaldoi.github.io/ |
+| Del prompt a la ECOE | https://fborrasumh.github.io/delpromptalaecoe/ |
+| Oposiciones de auxiliar administrativo con IA | https://oposicionesauxiliaresia.github.io/ |
 | Oráculo (FSE 2027) | https://fborrasumh.github.io/oraculo/ |
 | PAUsible | https://fborrasumh.github.io/pausible/ |
 | EstéticIA | https://fborrasumh.github.io/esteticia/ |
